@@ -72,17 +72,6 @@ python snake_game.py
 - Initial game speed: 5 FPS
 - Maximum game speed: 20 FPS
 
-## File Structure
-
-```
-snake-game/
-├── snake_game.py      # Main game file
-├── requirements.txt   # Python dependencies
-├── README.md         # This file
-├── LICENSE           # MIT License
-└── .gitignore        # Git ignore file
-```
-
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
