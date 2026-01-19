@@ -21,7 +21,7 @@ A classic Snake game implemented in Python using Pygame.
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/iblu23/simple-snake-game-python
 cd snake-game
 ```
 
